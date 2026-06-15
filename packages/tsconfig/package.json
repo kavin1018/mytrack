@@ -1,0 +1,13 @@
+{
+  "name": "tsconfig",
+  "version": "1.0.0",
+  "author": "yongtaiteng",
+  "license": "ISC",
+  "private": true,
+  "main": "index.js",
+  "files": [
+    "base.json",
+    "nextjs.json",
+    "react-library.json"
+  ]
+}

@@ -1,0 +1,15 @@
+**/node_modules
+**/.next
+**/.git
+**/.vscode
+**/.idea
+packages/**/node_modules
+packages/**/.next
+npm-debug.log
+Dockerfile
+.dockerignore
+.env
+.gitignore
+.vscode
+.eslintrc.js
+next.config.js

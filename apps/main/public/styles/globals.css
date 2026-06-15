@@ -1,0 +1,9 @@
+.grecaptcha-badge {
+  visibility: hidden;
+}
+.MuiLink-underlineAlways {
+  color: rgb(0, 46, 72);
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+}

@@ -1,0 +1,51 @@
+{
+  "name": "main",
+  "version": "1.0.0",
+  "private": true,
+  "author": "yongtaiteng",
+  "license": "ISC",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "../../node_modules/next/dist/bin/next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@azure/msal-browser": "^2.37.1",
+    "@azure/msal-react": "^1.5.8",
+    "@emotion/react": "11.10.6",
+    "@emotion/server": "11.10.0",
+    "@emotion/styled": "11.10.6",
+    "@fortawesome/fontawesome-svg-core": "6.4.0",
+    "@fortawesome/free-regular-svg-icons": "6.4.0",
+    "@fortawesome/free-solid-svg-icons": "6.4.0",
+    "@fortawesome/react-fontawesome": "0.2.0",
+    "@mmhe/client": "*",
+    "@mmhe/core": "*",
+    "@mui/icons-material": "^5.11.16",
+    "@mui/lab": "5.0.0-alpha.133",
+    "@mui/material": "^5.13.3",
+    "@mui/x-data-grid": "^6.5.0",
+    "dayjs": "1.11.7",
+    "html2canvas": "1.4.1",
+    "jspdf": "2.5.1",
+    "jspdf-autotable": "3.8.2",
+    "my-tasks": "*",
+    "next": "13.3.0",
+    "nprogress": "0.2.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-number-format": "5.2.2",
+    "react-quill": "2.0.0",
+    "xlsx": "0.18.5"
+  },
+  "devDependencies": {
+    "@svgr/webpack": "7.0.0",
+    "@types/crypto-js": "4.2.2",
+    "@types/node": "18.15.11",
+    "@types/react": "18.0.37",
+    "eslint": "8.38.0",
+    "tsconfig": "*",
+    "typescript": "5.0.4"
+  }
+}

@@ -1,0 +1,10 @@
+[submodule "packages/core-lib"]
+	path = packages/mmhe-core
+	url = https://github.com/MHBapps/core-lib.git
+[submodule "packages/server-lib"]
+	path = packages/mmhe-server
+	url = https://github.com/MHBapps/server-lib.git
+
+[submodule "packages/client-lib"]
+	path = packages/mmhe-client
+	url = https://github.com/MHBapps/client-lib.git

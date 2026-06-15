@@ -1,0 +1,25 @@
+import * as yup from 'yup';
+
+export const leaveEntitlementSchema = yup.object().shape({
+    LeaveTypeId: yup.string().required('Leave Type Id is Required'),
+    // SubLeaveTypeId: yup.string().required('Sub Leave Type Id is Required'),
+    SubLeaveGroupId: yup.string().required('Sub Leave Group Id is Required'),
+    // StaffTypeIds: yup.string().required('Staff Ids is Required'),
+    StaffTypes: yup.string().required('Staff Types is Required'),
+    Grades: yup.string().required('Grades Ids is Required'),
+    // WorkingGroup: yup.string().required('Working Group Ids is Required'),
+    LeaveCategories: yup.string().required('Leave Categories is Required'),
+    // IncludePublicHoliday: yup.string().required('Include Public Holiday is Required'),
+    // IncludeOffDay: yup.string().required('Include Offday is Required'),
+    // IncludeRestDay: yup.string().required('Include Rest day is Required'),
+    Gender: yup.string().required('Gender is Required'),
+    MaritalStatus: yup.string().required('Marital Status is Required'),
+    Religions: yup.string().required('Religions are Required'),
+    TotalServiceId: yup.string().required('Total Service Id is Required'),
+    TotalDays: yup.string().required('Total Days are Required'),
+    AutoUpdate: yup.string().required('Update Type is Required'),
+    DayType: yup.string().required('Day Type is Required'),
+    AllowCrossYear: yup.string().required('Allow Cross Year is Required'),
+    ApprovalWorkflow: yup.string().required('Approval Workflow is Required'),
+    IsAttachmentRequired: yup.string().required('Is Attachment Required is Required'),
+});

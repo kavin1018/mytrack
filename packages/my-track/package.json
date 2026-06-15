@@ -1,0 +1,28 @@
+{
+  "name": "my-leave",
+  "version": "1.0.0",
+  "author": "yongtaiteng",
+  "license": "ISC",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "source": "./src/index.ts",
+  "private": true,
+  "files": [
+    "dist/**"
+  ],
+  "scripts": {
+    "test": "jest",
+    "dev": "tsc -w",
+    "build": "tsc",
+    "lint": "TIMING=1 eslint src --fix",
+    "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/jest": "29.5.1",
+    "eslint": "8.38.0",
+    "jest": "29.5.0",
+    "tsconfig": "*",
+    "typescript": "5.0.4"
+  }
+}

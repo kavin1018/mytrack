@@ -1,0 +1,32 @@
+{
+  "name": "my-track",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/main",
+    "packages/tsconfig"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"/*.{ts,tsx,md}\"",
+    "start-api": "node -r esbuild-register ./apps/api/dist/index.js",
+    "start-main": "node -r esbuild-register ./apps/main/dist/index.js"
+  },
+  "devDependencies": {
+    "@types/file-saver": "2.0.7",
+    "eslint-config-custom": "*",
+    "prettier": "2.8.7",
+    "turbo": "latest"
+  },
+  "engines": {
+    "npm": ">=7.0.0",
+    "node": ">=14.0.0"
+  },
+  "packageManager": "npm@8.18.0",
+  "dependencies": {
+    "@mui/x-date-pickers": "7.19.0"
+  }
+}
